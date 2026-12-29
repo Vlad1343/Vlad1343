@@ -52,7 +52,7 @@
 <hr>
 <div align="center">
   <h3 align="center">📊 Career Analytics</h3>
-  <img src="https://cdn.jsdelivr.net/gh/Vlad1343/Vlad1343@16b074bec45738fe93ab73ccf25ba240ba2111d2/github-metrics.svg" alt="Detailed Metrics" width="600">
+  <img src="https://cdn.jsdelivr.net/gh/Vlad1343/Vlad1343@46be9e385a513983dd47cb01cbb9a6dd506fa56d/github-metrics.svg" alt="Detailed Metrics" width="600">
 </div>
 
 <br>
@@ -198,9 +198,9 @@
 <h3 align="center">🐍 Contribution Activity</h3>
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Vlad1343/Vlad1343@16b074bec45738fe93ab73ccf25ba240ba2111d2/dist/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Vlad1343/Vlad1343@16b074bec45738fe93ab73ccf25ba240ba2111d2/dist/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/Vlad1343/Vlad1343@16b074bec45738fe93ab73ccf25ba240ba2111d2/dist/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Vlad1343/Vlad1343@46be9e385a513983dd47cb01cbb9a6dd506fa56d/dist/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Vlad1343/Vlad1343@46be9e385a513983dd47cb01cbb9a6dd506fa56d/dist/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/Vlad1343/Vlad1343@46be9e385a513983dd47cb01cbb9a6dd506fa56d/dist/github-contribution-grid-snake.svg">
   </picture>
 </div>
 
